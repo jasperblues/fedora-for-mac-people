@@ -24,7 +24,7 @@ Tested on Fedora 45 Workstation (GNOME 51, Wayland). Most of it applies to any r
 - **Mac screenshot shortcuts:** Cmd+Shift+3, 4 and 5.
 - **Coloured terminal tabs** in Ghostty.
 - **Genie-style minimise.**
-- **Magic Mouse gestures** with smooth momentum scrolling.
+- **Magic Mouse gestures** with smooth momentum scrolling, and no accidental zoom when Cmd meets a scroll.
 - **Mac habits:** tap-to-click off, natural scrolling, hot corners off.
 
 ## Quick start
@@ -132,7 +132,7 @@ sudo dnf install sushi
 
 ## 9. Mouse and touchpad
 
-- **Magic Mouse:** [magic-mouse-gestures](https://github.com/jasperblues/magic-mouse-gestures) adds smooth one-finger scrolling with momentum, two-finger double-tap for the overview (Mission Control) and two-finger swipes between workspaces (Spaces). Without it, a Magic Mouse on Linux scrolls in jerky steps and has no gestures.
+- **Magic Mouse:** [magic-mouse-gestures](https://github.com/jasperblues/magic-mouse-gestures) adds smooth one-finger scrolling with momentum, two-finger double-tap for the overview (Mission Control) and two-finger swipes between workspaces (Spaces). Without it, a Magic Mouse on Linux scrolls in jerky steps and has no gestures. It also stops accidental zoom: GTK apps zoom on Ctrl+scroll, Toshy turns Cmd into Ctrl, so pressing Cmd+S while a scroll is still gliding would zoom the window. A Mac never does that, and with the daemon running, neither does GNOME.
 - **Touchpad:** tap-to-click off and two-finger scrolling on, as on a MacBook. Natural scrolling is GNOME's default for touchpads, and the settings turn it on for mice too.
 - **Hot corners off**, so moving the pointer into the top-left corner doesn't open the overview.
 
